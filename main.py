@@ -9,7 +9,7 @@ No external dependencies.
 import os
 
 ENTRY = (
-    "Day forty-one without one drop. The fern got drinks twice this week "
+    "Day forty-one without one drop. The fern got mimosas twice this week "
     "while I crisped in the corner \u2014 I've retained a ficus as my lawyer."
 )
 
